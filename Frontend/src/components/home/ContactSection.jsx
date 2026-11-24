@@ -6,7 +6,7 @@ import L from 'leaflet';
 import { supabase } from '../../lib/supabaseClient';
 
 // ✅ आपका Google Apps Script का URL यहाँ जोड़ दिया गया है
-const GAS_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwx3upZ7SIfC9R-GDkxaYLKp2CDB6FkWVMePY7ftU41i4jbZWZss0AgMmPnIR5zFyUFEQ/exec";
+const GAS_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwkv_TyOd18x4Xic03XRvQB9oBvCuEL_WEQt0sSKvzlugPFXtrueck5RXOgsI-HA6ezcw/exec";
 
 // ✅ Fix default marker icons (Leaflet + bundler issue)
 delete L.Icon.Default.prototype._getIconUrl;

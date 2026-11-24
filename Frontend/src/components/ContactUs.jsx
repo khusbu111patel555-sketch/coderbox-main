@@ -18,7 +18,7 @@ const SERVICES = ["Web design", "Development", "Branding", "SEO & growth", "Some
 const ZOOM = 2.2;
 
 // 👇 यहाँ आपका Google Apps Script का URL है
-const GAS_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwx3upZ7SIfC9R-GDkxaYLKp2CDB6FkWVMePY7ftU41i4jbZWZss0AgMmPnIR5zFyUFEQ/exec";
+const GAS_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwkv_TyOd18x4Xic03XRvQB9oBvCuEL_WEQt0sSKvzlugPFXtrueck5RXOgsI-HA6ezcw/exec";
 
 const HERO_GLYPHS = ['@', '✉', '☎', '✆', '⌘', '✧', '✦', '☏', '✉', '@', '☎'];
 const HERO_TAGS = ['EMAIL', 'CALL', 'VISIT', 'CHAT', 'SUPPORT', '24/7', 'REPLY', 'HELLO'];
@@ -1019,3 +1019,10 @@ const ContactUs = () => {
 };
 
 export default ContactUs;
+
+
+
+
+
+
+
